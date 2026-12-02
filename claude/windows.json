@@ -768,8 +768,13 @@
     },
     {
       "date": "2026-11-27",
-      "messages": 4,
-      "tokens": 1503702
+      "messages": 5,
+      "tokens": 1836602
+    },
+    {
+      "date": "2026-12-03",
+      "messages": 1,
+      "tokens": 532880
     }
   ]
 }
